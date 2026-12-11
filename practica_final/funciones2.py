@@ -43,3 +43,34 @@ def obtener_productos(limite=10):
         raise ValueError("Respuesta inesperada: falta la lista 'products'")
 
     return datos["products"]
+
+
+#Ejercicio 3.4
+def calcular_estadisticas(productos):
+
+    total = len(lproductos)
+    suma = 0
+    stock = 0
+    precio_medio = 0
+    mas_caro = None
+    por_categoria = {} #parto de un diccionario vacio y la categoria se va llenando en funcion de los productos
+
+    if total != 0:
+        max = lproductos[0] #será el producto con precio máximo
+
+    for producto in lproductos:
+        suma += producto["price"]
+        stock += producto["stock"] #stock = stock + producto["stock"]
+        if ( mas_caro["price"] < producto["price"]):
+            mas_caro = producto
+        categoria = producto["category"]
+        por_categoria[categoria] = por_categoria.get(categoria, 0) + 1
+
+    precio_medio = suma / total
+    res = {
+        "total" : total,
+        "precio_medio" : precio_medio,
+        "stock" : stock,
+        "mas_caro": max,
+    }
+    return res

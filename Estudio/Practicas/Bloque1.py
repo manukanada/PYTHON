@@ -5,6 +5,7 @@ def mostrar_inventario(servidores):
         print("No existen servidores en el inventario")
         return
     print(f"{'ID':<5} {'NOMBRE':<13} {'ROL':<16} {'ESTADO':<10}{'CPU':<8}{'RAM':<8}" )
+    print("-"*95)
     for x in servidores:
         #print(f"{x["id"]} {x["nombre"]}  {x["rol"]}  {x["estado"]}  {x["cpu"]}  {x["ram"]}")
         print(f"{x["id"]:<5} {x["nombre"]:<13}  {x["rol"]:<16}  {x["estado"]:<10}  {x["cpu"]:<8}  {x["ram"]:<8}");
