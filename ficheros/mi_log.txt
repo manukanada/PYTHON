@@ -1,0 +1,3 @@
+[manuel]: hola
+[lucia]: adios
+[pepe]: hasta luego
